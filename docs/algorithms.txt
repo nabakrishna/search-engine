@@ -1,0 +1,9 @@
+Algorithms are step-by-step procedures for solving computational problems.
+Sorting algorithms like quicksort, mergesort, and heapsort are fundamental building blocks.
+Dynamic programming breaks problems into overlapping subproblems for efficient solutions.
+Greedy algorithms make locally optimal choices to approximate globally optimal solutions.
+Graph algorithms such as Dijkstra and Bellman-Ford solve shortest path problems.
+String matching algorithms like KMP and Rabin-Karp power text search applications.
+The time complexity of an algorithm describes how runtime grows with input size.
+Big-O notation is the standard language for describing algorithm complexity.
+Recursion is a powerful technique where a function calls itself to solve subproblems.

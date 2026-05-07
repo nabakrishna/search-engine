@@ -1,0 +1,9 @@
+Search engines index billions of web pages to answer user queries in milliseconds.
+The inverted index is the core data structure behind every search engine.
+TF-IDF is a classic ranking algorithm that measures how important a word is to a document.
+Google PageRank was a revolutionary algorithm that ranked pages by their link graph.
+Web crawlers automatically discover and parse new pages to keep the index fresh.
+Modern search engines use machine learning models to understand query intent.
+Indexing involves tokenizing text, removing stop words, and building posting lists.
+A search engine must handle spelling errors, synonyms, and natural language queries.
+Relevance ranking determines which documents best satisfy a user query.

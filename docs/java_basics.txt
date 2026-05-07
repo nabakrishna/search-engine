@@ -1,0 +1,8 @@
+Java is a powerful, object-oriented programming language.
+Java is widely used for building enterprise applications, Android apps, and web services.
+Java supports multithreading, making it ideal for concurrent programming.
+The Java Virtual Machine (JVM) allows Java programs to run on any platform.
+Java has a rich standard library with support for data structures, networking, and I/O.
+Java developers often use frameworks like Spring, Hibernate, and Maven.
+Object-oriented principles such as encapsulation, inheritance, and polymorphism are central to Java.
+Java is statically typed, which helps catch errors at compile time.

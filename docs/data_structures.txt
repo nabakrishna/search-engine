@@ -1,0 +1,9 @@
+Data structures are fundamental to computer science and programming.
+A HashMap allows fast key-value lookups and is commonly used to build inverted indexes.
+Linked lists store data sequentially and support efficient insertion and deletion.
+Binary search trees allow ordered data storage with O(log n) search complexity.
+Graphs represent networks and are used in social networks, routing, and search engines.
+Stacks and queues are linear data structures used in algorithms like DFS and BFS.
+Arrays provide constant-time access by index and are the basis for many other structures.
+Hash tables power the implementations of sets and maps in Java and other languages.
+Understanding data structures is essential for writing efficient algorithms.
